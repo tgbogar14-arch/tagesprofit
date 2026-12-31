@@ -1,0 +1,10 @@
+{
+  "schemaVersion": 1,
+  "id": "tagesprofit",
+  "version": "1.0.0",
+  "name": "Tagesprofit",
+  "description": "Tagesziel, Einnahmen, Ausgaben und Statistiken fuer HugoSMP.",
+  "environment": "client",
+  "entrypoints": { "client": ["de.tagesprofit.TagesProfit"] },
+  "depends": { "fabricloader": ">=0.19.5", "minecraft": "~26.3", "java": ">=25", "fabric-api": "*" }
+}
